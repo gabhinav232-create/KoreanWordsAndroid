@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Korean Lock-Screen Words</string>
+    <string name="widget_description">A rotating Korean vocabulary word on your home screen</string>
+    <string name="lock_wallpaper_description">Your chosen wallpaper with a Korean word that changes when the screen wakes.</string>
+</resources>

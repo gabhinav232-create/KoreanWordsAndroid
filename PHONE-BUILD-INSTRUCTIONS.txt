@@ -1,0 +1,16 @@
+PHONE-ONLY APK BUILD USING GITHUB ACTIONS
+
+1. In your phone browser, open https://github.com and create/sign into a free account.
+2. Create a NEW PUBLIC repository named KoreanWordsAndroid (public repositories allow GitHub Actions minutes on the free plan; do not put secrets in this source project).
+3. On the repository page, choose Add file > Upload files. Upload the entire extracted KoreanWordsAndroid folder's CONTENTS so that the repository root contains the KoreanWordsAndroid folder. If your browser cannot upload a folder, use GitHub's web editor to create files and upload folders in batches, or tell ChatGPT which screen you are on for help.
+4. Create the workflow file: Add file > Create new file. Enter this exact path:
+   .github/workflows/android-apk.yml
+   Paste the workflow contents from this package's .github/workflows/android-apk.yml and commit it.
+5. Open the repository's Actions tab. Select 'Build Korean Words APK', tap Run workflow, and confirm.
+6. Wait for the workflow to finish with a green check. Open the completed run, scroll to Artifacts, and download KoreanWordsAndroid-debug-apk.
+7. Extract the downloaded artifact ZIP. It contains app-debug.apk. Tap it to install. If Android blocks it, allow your browser or Files app to install unknown apps, then retry.
+
+Notes:
+- This is a debug APK for personal testing, not a Play Store release or signed production build.
+- The first build may fail if the source project has compilation issues. If it does, open the failed run, copy the error log, and send it to ChatGPT to fix.
+- The repository will contain your source code. Do not upload passwords, payment credentials, signing keys, or private customer information.
